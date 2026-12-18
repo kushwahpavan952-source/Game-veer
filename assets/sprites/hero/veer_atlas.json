@@ -1,0 +1,64 @@
+{
+  "frame_size": [
+    128,
+    128
+  ],
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": 4
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4
+    },
+    "run": {
+      "row": 2,
+      "frames": 4
+    },
+    "jump": {
+      "row": 3,
+      "frames": 4
+    },
+    "fall": {
+      "row": 4,
+      "frames": 4
+    },
+    "land": {
+      "row": 5,
+      "frames": 4
+    },
+    "climb": {
+      "row": 6,
+      "frames": 4
+    },
+    "push": {
+      "row": 7,
+      "frames": 4
+    },
+    "pull": {
+      "row": 8,
+      "frames": 4
+    },
+    "interact": {
+      "row": 9,
+      "frames": 4
+    },
+    "puzzle_success": {
+      "row": 10,
+      "frames": 4
+    },
+    "hurt": {
+      "row": 11,
+      "frames": 4
+    },
+    "death": {
+      "row": 12,
+      "frames": 4
+    },
+    "victory": {
+      "row": 13,
+      "frames": 4
+    }
+  }
+}

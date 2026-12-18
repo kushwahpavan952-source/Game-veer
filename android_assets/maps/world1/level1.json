@@ -1,0 +1,856 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "world_id": "world_1",
+    "world_num": 1,
+    "level_id": "w1_l1",
+    "level_num": 1,
+    "title_key": "level.w1_l1.title",
+    "logical_resolution": {
+      "width": 1280,
+      "height": 720
+    },
+    "tile_size": 64,
+    "map_dimensions_px": {
+      "width": 19200,
+      "height": 1440
+    },
+    "bgm_default": "bgm_world1_village",
+    "bgm_zone5": "bgm_temple_mystery",
+    "difficulty_tier": 1
+  },
+  "camera_bounds": {
+    "min_x": 0,
+    "max_x": 19200,
+    "min_y": 0,
+    "max_y": 1440,
+    "deadzone_px": {
+      "width": 160,
+      "height": 96
+    }
+  },
+  "asset_manifest": {
+    "atlases": [
+      {
+        "id": "hero_veer",
+        "path": "assets/sprites/hero/veer_atlas.json"
+      },
+      {
+        "id": "world_tiles",
+        "path": "assets/sprites/worlds/world1_tiles_atlas.json"
+      },
+      {
+        "id": "puzzles_w1",
+        "path": "assets/sprites/puzzles/puzzles_atlas.json"
+      },
+      {
+        "id": "npcs_w1",
+        "path": "assets/sprites/npcs/npcs_atlas.json"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg_sky",
+        "path": "assets/backgrounds/w1_bg_sky.png",
+        "parallax_x": 0.05
+      },
+      {
+        "id": "bg_far",
+        "path": "assets/backgrounds/w1_bg_far.png",
+        "parallax_x": 0.15
+      },
+      {
+        "id": "bg_mid",
+        "path": "assets/backgrounds/w1_bg_mid.png",
+        "parallax_x": 0.4
+      }
+    ]
+  },
+  "zones": [
+    {
+      "id": "zone_1",
+      "name_key": "zone.z1",
+      "x_start": 0,
+      "x_end": 3200,
+      "bgm_id": "bgm_world1_village"
+    },
+    {
+      "id": "zone_2",
+      "name_key": "zone.z2",
+      "x_start": 3200,
+      "x_end": 7040,
+      "bgm_id": "bgm_world1_village"
+    },
+    {
+      "id": "zone_3",
+      "name_key": "zone.z3",
+      "x_start": 7040,
+      "x_end": 11520,
+      "bgm_id": "bgm_world1_village"
+    },
+    {
+      "id": "zone_4",
+      "name_key": "zone.z4",
+      "x_start": 11520,
+      "x_end": 15360,
+      "bgm_id": "bgm_world1_village"
+    },
+    {
+      "id": "zone_5",
+      "name_key": "zone.z5",
+      "x_start": 15360,
+      "x_end": 19200,
+      "bgm_id": "bgm_temple_mystery"
+    }
+  ],
+  "player_spawn": {
+    "x": 320,
+    "y": 896,
+    "facing": "right"
+  },
+  "collisions": {
+    "static_solids": [
+      {
+        "id": "ground_z1_z3",
+        "x": 0,
+        "y": 960,
+        "w": 12800,
+        "h": 480
+      },
+      {
+        "id": "fence_z1",
+        "x": 1152,
+        "y": 896,
+        "w": 64,
+        "h": 64
+      },
+      {
+        "id": "upper_mill_deck",
+        "x": 10240,
+        "y": 448,
+        "w": 640,
+        "h": 48
+      },
+      {
+        "id": "ground_z4_z5",
+        "x": 14720,
+        "y": 960,
+        "w": 4480,
+        "h": 480
+      },
+      {
+        "id": "river_island_ground",
+        "x": 13568,
+        "y": 1216,
+        "w": 640,
+        "h": 64
+      }
+    ],
+    "one_way_platforms": [
+      {
+        "id": "roof_z1_opt",
+        "x": 1600,
+        "y": 640,
+        "w": 768,
+        "h": 24
+      },
+      {
+        "id": "mill_mid_step",
+        "x": 8576,
+        "y": 576,
+        "w": 448,
+        "h": 24
+      },
+      {
+        "id": "banyan_branch_z5",
+        "x": 17408,
+        "y": 704,
+        "w": 576,
+        "h": 24
+      }
+    ],
+    "ladders": [
+      {
+        "id": "ladder_z3_mill",
+        "x": 8576,
+        "y": 576,
+        "w": 64,
+        "h": 384
+      },
+      {
+        "id": "ladder_z4_island",
+        "x": 13696,
+        "y": 960,
+        "w": 64,
+        "h": 256
+      }
+    ],
+    "hazards": [
+      {
+        "id": "river_z4",
+        "type": "river_safe_reset",
+        "damage_hearts": 0,
+        "x": 12800,
+        "y": 1280,
+        "w": 1920,
+        "h": 160,
+        "safe_return_x": 12608,
+        "safe_return_y": 864
+      },
+      {
+        "id": "thorns_z3_01",
+        "type": "thorns_damage",
+        "damage_hearts": 1,
+        "x": 9152,
+        "y": 928,
+        "w": 128,
+        "h": 32
+      }
+    ]
+  },
+  "moving_platforms": [
+    {
+      "id": "lift_z3_01",
+      "x": 9984,
+      "y": 896,
+      "w": 192,
+      "h": 32,
+      "target_x": 9984,
+      "target_y": 448,
+      "speed_px_sec": 110,
+      "starts_active": false,
+      "asset_ref": "puzzles_w1:wood_lift"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp_01",
+      "zone_id": "zone_2",
+      "x": 3456,
+      "y": 864,
+      "respawn_x": 3456,
+      "respawn_y": 864
+    },
+    {
+      "id": "cp_02",
+      "zone_id": "zone_3",
+      "x": 11264,
+      "y": 864,
+      "respawn_x": 11264,
+      "respawn_y": 864
+    },
+    {
+      "id": "cp_03",
+      "zone_id": "zone_4",
+      "x": 15104,
+      "y": 864,
+      "respawn_x": 15104,
+      "respawn_y": 864
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc_mukhiya_baba",
+      "zone_id": "zone_2",
+      "x": 4352,
+      "y": 832,
+      "dialogue_key": "dlg.mukhiya.intro",
+      "quest_id": "quest_main_bridge"
+    },
+    {
+      "id": "npc_dadi_amma",
+      "zone_id": "zone_2",
+      "x": 6144,
+      "y": 832,
+      "dialogue_key": "dlg.dadi.clue",
+      "quest_id": "quest_side_lamp",
+      "reward_coins": 5
+    }
+  ],
+  "enemies_guardians": [
+    {
+      "id": "guardian_stone_sentinel",
+      "type": "stone_sentinel",
+      "zone_id": "zone_5",
+      "patrol_min_x": 16512,
+      "patrol_max_x": 17920,
+      "y": 768,
+      "speed_px_sec": 120,
+      "wave_interval_sec": 4.0,
+      "wave_telegraph_sec": 0.7,
+      "wave_damage_hearts": 1,
+      "required_switches": [
+        "peace_switch_left",
+        "peace_switch_right"
+      ],
+      "reward_shard_id": "prana_shard_03"
+    }
+  ],
+  "interactive_objects": [
+    {
+      "id": "crate_z3_01",
+      "type": "push_pull_crate",
+      "x": 8832,
+      "y": 896,
+      "w": 64,
+      "h": 64,
+      "reset_x": 8832,
+      "reset_y": 896
+    },
+    {
+      "id": "plate_z3_01",
+      "type": "pressure_plate",
+      "x": 9344,
+      "y": 928,
+      "w": 96,
+      "h": 32
+    },
+    {
+      "id": "lever_z3_01",
+      "type": "lever",
+      "x": 9664,
+      "y": 896,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "id": "pillar_01",
+      "type": "sun_pillar",
+      "x": 12032,
+      "y": 768,
+      "w": 96,
+      "h": 192,
+      "initial_state": 2,
+      "target_state": 0
+    },
+    {
+      "id": "pillar_02",
+      "type": "sun_pillar",
+      "x": 12224,
+      "y": 768,
+      "w": 96,
+      "h": 192,
+      "initial_state": 0,
+      "target_state": 1
+    },
+    {
+      "id": "pillar_03",
+      "type": "sun_pillar",
+      "x": 12416,
+      "y": 768,
+      "w": 96,
+      "h": 192,
+      "initial_state": 1,
+      "target_state": 2
+    },
+    {
+      "id": "bridge_z4",
+      "type": "drawbridge",
+      "x": 12800,
+      "y": 960,
+      "w": 1920,
+      "h": 48,
+      "starts_lowered": false
+    },
+    {
+      "id": "peace_switch_left",
+      "type": "peace_switch",
+      "x": 16128,
+      "y": 832,
+      "w": 96,
+      "h": 128
+    },
+    {
+      "id": "peace_switch_right",
+      "type": "peace_switch",
+      "x": 17792,
+      "y": 576,
+      "w": 96,
+      "h": 128
+    },
+    {
+      "id": "temple_sun_gate",
+      "type": "temple_gate",
+      "x": 18816,
+      "y": 640,
+      "w": 256,
+      "h": 320,
+      "required_shards": 3
+    }
+  ],
+  "puzzles_and_triggers": [
+    {
+      "id": "puzzle_1_waterwheel",
+      "zone_id": "zone_3",
+      "inputs": [
+        "plate_z3_01",
+        "lever_z3_01"
+      ],
+      "on_solve_actions": [
+        "activate:lift_z3_01",
+        "grant:bridge_key_gear"
+      ]
+    },
+    {
+      "id": "puzzle_2_sun_pillars",
+      "zone_id": "zone_4",
+      "inputs": [
+        "pillar_01",
+        "pillar_02",
+        "pillar_03"
+      ],
+      "requires_item": "bridge_key_gear",
+      "on_solve_actions": [
+        "lower:bridge_z4",
+        "spawn:prana_shard_02"
+      ]
+    }
+  ],
+  "collectibles": {
+    "coin_summary": {
+      "main_path": 35,
+      "optional_and_side_quest": 15,
+      "total": 50
+    },
+    "coins": [
+      {
+        "id": "coin_z1_m01",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 640,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m02",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 880,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m03",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 1120,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m04",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 1360,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m05",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 1600,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m06",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 1840,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m07",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 2080,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_m08",
+        "zone_id": "zone_1",
+        "category": "main",
+        "x": 2320,
+        "y": 896
+      },
+      {
+        "id": "coin_z1_o01",
+        "zone_id": "zone_1",
+        "category": "optional",
+        "x": 1680,
+        "y": 576
+      },
+      {
+        "id": "coin_z1_o02",
+        "zone_id": "zone_1",
+        "category": "optional",
+        "x": 1792,
+        "y": 576
+      },
+      {
+        "id": "coin_z1_o03",
+        "zone_id": "zone_1",
+        "category": "optional",
+        "x": 1904,
+        "y": 576
+      },
+      {
+        "id": "coin_z1_o04",
+        "zone_id": "zone_1",
+        "category": "optional",
+        "x": 2016,
+        "y": 576
+      },
+      {
+        "id": "coin_z1_o05",
+        "zone_id": "zone_1",
+        "category": "optional",
+        "x": 2128,
+        "y": 576
+      },
+      {
+        "id": "coin_z2_m01",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 3648,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_m02",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 4032,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_m03",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 4416,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_m04",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 4800,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_m05",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 5184,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_m06",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 5568,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_m07",
+        "zone_id": "zone_2",
+        "category": "main",
+        "x": 5952,
+        "y": 896
+      },
+      {
+        "id": "coin_z2_q01",
+        "zone_id": "zone_2",
+        "category": "side_quest_dadi",
+        "granted_by": "quest_side_lamp",
+        "x": 6144,
+        "y": 832
+      },
+      {
+        "id": "coin_z2_q02",
+        "zone_id": "zone_2",
+        "category": "side_quest_dadi",
+        "granted_by": "quest_side_lamp",
+        "x": 6144,
+        "y": 832
+      },
+      {
+        "id": "coin_z2_q03",
+        "zone_id": "zone_2",
+        "category": "side_quest_dadi",
+        "granted_by": "quest_side_lamp",
+        "x": 6144,
+        "y": 832
+      },
+      {
+        "id": "coin_z2_q04",
+        "zone_id": "zone_2",
+        "category": "side_quest_dadi",
+        "granted_by": "quest_side_lamp",
+        "x": 6144,
+        "y": 832
+      },
+      {
+        "id": "coin_z2_q05",
+        "zone_id": "zone_2",
+        "category": "side_quest_dadi",
+        "granted_by": "quest_side_lamp",
+        "x": 6144,
+        "y": 832
+      },
+      {
+        "id": "coin_z3_m01",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 7296,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m02",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 7744,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m03",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 8192,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m04",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 8640,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m05",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 9088,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m06",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 9536,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m07",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 9984,
+        "y": 896
+      },
+      {
+        "id": "coin_z3_m08",
+        "zone_id": "zone_3",
+        "category": "main",
+        "x": 10432,
+        "y": 896
+      },
+      {
+        "id": "coin_z4_m01",
+        "zone_id": "zone_4",
+        "category": "main",
+        "x": 11776,
+        "y": 864
+      },
+      {
+        "id": "coin_z4_m02",
+        "zone_id": "zone_4",
+        "category": "main",
+        "x": 12256,
+        "y": 864
+      },
+      {
+        "id": "coin_z4_m03",
+        "zone_id": "zone_4",
+        "category": "main",
+        "x": 12736,
+        "y": 864
+      },
+      {
+        "id": "coin_z4_m04",
+        "zone_id": "zone_4",
+        "category": "main",
+        "x": 13216,
+        "y": 864
+      },
+      {
+        "id": "coin_z4_m05",
+        "zone_id": "zone_4",
+        "category": "main",
+        "x": 13696,
+        "y": 864
+      },
+      {
+        "id": "coin_z4_m06",
+        "zone_id": "zone_4",
+        "category": "main",
+        "x": 14176,
+        "y": 864
+      },
+      {
+        "id": "coin_z4_o01",
+        "zone_id": "zone_4",
+        "category": "optional",
+        "x": 13632,
+        "y": 1152
+      },
+      {
+        "id": "coin_z4_o02",
+        "zone_id": "zone_4",
+        "category": "optional",
+        "x": 13728,
+        "y": 1152
+      },
+      {
+        "id": "coin_z4_o03",
+        "zone_id": "zone_4",
+        "category": "optional",
+        "x": 13824,
+        "y": 1152
+      },
+      {
+        "id": "coin_z4_o04",
+        "zone_id": "zone_4",
+        "category": "optional",
+        "x": 13920,
+        "y": 1152
+      },
+      {
+        "id": "coin_z4_o05",
+        "zone_id": "zone_4",
+        "category": "optional",
+        "x": 14016,
+        "y": 1152
+      },
+      {
+        "id": "coin_z5_m01",
+        "zone_id": "zone_5",
+        "category": "main",
+        "x": 15616,
+        "y": 896
+      },
+      {
+        "id": "coin_z5_m02",
+        "zone_id": "zone_5",
+        "category": "main",
+        "x": 16064,
+        "y": 896
+      },
+      {
+        "id": "coin_z5_m03",
+        "zone_id": "zone_5",
+        "category": "main",
+        "x": 16512,
+        "y": 896
+      },
+      {
+        "id": "coin_z5_m04",
+        "zone_id": "zone_5",
+        "category": "main",
+        "x": 16960,
+        "y": 896
+      },
+      {
+        "id": "coin_z5_m05",
+        "zone_id": "zone_5",
+        "category": "main",
+        "x": 17408,
+        "y": 896
+      },
+      {
+        "id": "coin_z5_m06",
+        "zone_id": "zone_5",
+        "category": "main",
+        "x": 17856,
+        "y": 896
+      }
+    ],
+    "prana_shards": [
+      {
+        "id": "prana_shard_01",
+        "zone_id": "zone_3",
+        "x": 10496,
+        "y": 384,
+        "initially_visible": true
+      },
+      {
+        "id": "prana_shard_02",
+        "zone_id": "zone_4",
+        "x": 14208,
+        "y": 864,
+        "initially_visible": false
+      },
+      {
+        "id": "prana_shard_03",
+        "zone_id": "zone_5",
+        "x": 18176,
+        "y": 864,
+        "initially_visible": false
+      }
+    ],
+    "hidden_relics": [
+      {
+        "id": "relic_z2_lamp",
+        "zone_id": "zone_2",
+        "x": 5120,
+        "y": 896
+      },
+      {
+        "id": "relic_z4_seal",
+        "zone_id": "zone_4",
+        "x": 13952,
+        "y": 1152
+      }
+    ],
+    "lore_scrolls": [
+      {
+        "id": "lore_z1_roof",
+        "zone_id": "zone_1",
+        "x": 2176,
+        "y": 576
+      },
+      {
+        "id": "lore_z5_banyan",
+        "zone_id": "zone_5",
+        "x": 16896,
+        "y": 640
+      }
+    ]
+  },
+  "optional_areas": [
+    {
+      "id": "opt_z1_roof",
+      "zone_id": "zone_1",
+      "bounds": {
+        "x": 1536,
+        "y": 448,
+        "w": 896,
+        "h": 256
+      }
+    },
+    {
+      "id": "opt_z2_well_cave",
+      "zone_id": "zone_2",
+      "bounds": {
+        "x": 4864,
+        "y": 832,
+        "w": 512,
+        "h": 160
+      }
+    },
+    {
+      "id": "opt_z4_river_island",
+      "zone_id": "zone_4",
+      "bounds": {
+        "x": 13568,
+        "y": 1088,
+        "w": 640,
+        "h": 224
+      }
+    }
+  ]
+}

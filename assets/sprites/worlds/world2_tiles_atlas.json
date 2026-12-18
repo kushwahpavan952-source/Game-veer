@@ -1,0 +1,21 @@
+{
+  "tile_size": 64,
+  "tiles": {
+    "grass_top": [
+      0,
+      0
+    ],
+    "soil": [
+      64,
+      0
+    ],
+    "platform": [
+      128,
+      0
+    ],
+    "ladder": [
+      192,
+      0
+    ]
+  }
+}

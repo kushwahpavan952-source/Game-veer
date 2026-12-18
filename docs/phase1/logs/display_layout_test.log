@@ -1,0 +1,6 @@
+Command: g++ -std=c++17 -Wall -Wextra -Werror -I src src/core/DisplayLayout.cpp tests/test_display_layout.cpp
+Compile Exit Code: 0
+[PASS] 16:9 (1920x1080) -> logical 1280x720 scale=1.5 safeW=1232
+[PASS] 20:9 (2400x1080, cutout L=96 R=36) -> logical 1600x720 safeX=64 safeW=1512
+[PASS] 19.5:9 (2340x1080) -> logical 1560x720 safeX=56
+ALL DISPLAY LAYOUT TESTS PASSED (3/3)
